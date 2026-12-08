@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name, PhD | Neuroscience Research</title>
+  <meta name="description" content="Personal website of Your Name, PhD: pain neural circuits and opioid addiction research.">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #22252a;
+      --muted: #5f6670;
+      --accent: #2f5d8a;
+      --line: #e3e0d8;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    a { color: var(--accent); }
+    nav {
+      position: sticky; top: 0;
+      background: rgba(251,250,247,0.95);
+      border-bottom: 1px solid var(--line);
+      z-index: 10;
+    }
+    nav .inner {
+      max-width: 860px; margin: 0 auto; padding: 14px 24px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    }
+    nav .name { font-weight: bold; text-decoration: none; color: var(--text); }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; }
+    nav ul a {
+      text-decoration: none; color: var(--muted);
+      font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px;
+    }
+    nav ul a:hover { color: var(--accent); }
+    main { max-width: 860px; margin: 0 auto; padding: 0 24px 60px; }
+    header.hero {
+      display: flex; gap: 36px; align-items: center; padding: 56px 0 40px; flex-wrap: wrap;
+    }
+    .photo {
+      width: 170px; height: 170px; border-radius: 50%;
+      background: #dfe6ee; flex-shrink: 0; object-fit: cover;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-family: sans-serif; font-size: 14px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 2.2em; line-height: 1.2; }
+    .hero .title { margin: 0 0 14px; color: var(--muted); font-size: 1.1em; }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .links a {
+      font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px;
+      text-decoration: none; border: 1px solid var(--line); background: var(--card);
+      padding: 6px 12px; border-radius: 6px;
+    }
+    .links a:hover { border-color: var(--accent); }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.5em; margin: 0 0 18px; }
+    h3 { margin: 0 0 6px; font-size: 1.1em; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px;
+    }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95em; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .skills ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    .pubs { padding-left: 20px; }
+    .pubs li { margin-bottom: 14px; }
+    .pubs .journal { font-style: italic; }
+    .placeholder { background: #fff6d6; padding: 0 3px; border-radius: 3px; }
+    footer {
+      text-align: center; color: var(--muted); font-size: 14px; padding: 30px 24px;
+      border-top: 1px solid var(--line);
+      font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    @media (max-width: 600px) {
+      header.hero { flex-direction: column; text-align: center; padding-top: 36px; }
+      .links { justify-content: center; }
+      nav ul { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       HOW TO EDIT: change any text between the tags.
+       Yellow-highlighted text = placeholder to replace.
+       When you're done replacing a placeholder, you can delete
+       class="placeholder" so the yellow highlight goes away.
+       ============================================================ -->
+
+  <nav>
+    <div class="inner">
+      <a class="name" href="#">Your Name, PhD</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===== HEADER ===== -->
+    <header class="hero">
+      <!-- To add a photo: upload photo.jpg to GitHub, then replace the div below with:
+           <img class="photo" src="photo.jpg" alt="Your Name"> -->
+      <div class="photo">Photo</div>
+      <div>
+        <h1><span class="placeholder">Your Name</span>, PhD</h1>
+        <p class="title">Neuroscientist · Pain Circuits &amp; Opioid Addiction<br>
+          <span class="placeholder">Department, University</span></p>
+        <div class="links">
+          <a href="#" class="placeholder">Google Scholar</a>
+          <a href="#" class="placeholder">ORCID</a>
+          <a href="#" class="placeholder">LinkedIn</a>
+          <a href="#" class="placeholder">CV (PDF)</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <h2>About</h2>
+      <p class="placeholder">
+        I am a neuroscientist studying how the brain and spinal cord process pain, and how opioids
+        reshape these circuits in addiction. I received my PhD in [field] from [university] in 2011
+        and have since worked at [institution], where I lead the lab's in vivo mouse experiments
+        and data analysis.
+      </p>
+      <p class="placeholder">
+        I am especially interested in bridging preclinical findings to clinical questions,
+        and in using computational and data-analysis tools to get more out of behavioral and
+        imaging data.
+      </p>
+    </section>
+
+    <!-- ===== RESEARCH ===== -->
+    <section id="research">
+      <h2>Research</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Pain neural circuits</h3>
+          <p class="placeholder">One or two sentences, in plain language, about what you study here and why it matters.</p>
+        </div>
+        <div class="card">
+          <h3>Opioid addiction pathways</h3>
+          <p class="placeholder">One or two sentences about this line of work.</p>
+        </div>
+        <div class="card">
+          <h3><span class="placeholder">Third topic</span></h3>
+          <p class="placeholder">Add another research area, or delete this card.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>In vivo</h3>
+          <ul class="placeholder">
+            <li>Mouse surgery &amp; stereotaxic injection</li>
+            <li>Pain behavioral assays</li>
+            <li>Drug self-administration / addiction models</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Histology &amp; imaging</h3>
+          <ul class="placeholder">
+            <li>Immunohistochemistry</li>
+            <li>Confocal / fluorescence microscopy</li>
+            <li>Image quantification</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Data &amp; computation</h3>
+          <ul class="placeholder">
+            <li>Statistical analysis</li>
+            <li>Python (learning)</li>
+            <li>Data visualization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <p>Full list on <a href="#" class="placeholder">Google Scholar</a> or <a href="#" class="placeholder">PubMed</a>.</p>
+      <ol class="pubs">
+        <!-- Copy one <li>...</li> block per paper -->
+        <li class="placeholder">
+          Author A, <b>Your Name</b>, Author C. Title of the paper.
+          <span class="journal">Journal Name</span>. 2024;12:345–356.
+          <a href="#">[PubMed]</a>
+        </li>
+        <li class="placeholder">
+          <b>Your Name</b>, Author B. Title of another paper.
+          <span class="journal">Journal Name</span>. 2021;8:100–110.
+          <a href="#">[PubMed]</a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:your.email@university.edu" class="placeholder">your.email@university.edu</a></p>
+      <p class="placeholder">Department, University, City, State</p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 <span class="placeholder">Your Name</span>
+  </footer>
+
+</body>
+</html>
